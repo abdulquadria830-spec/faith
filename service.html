@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Our Services | Faith Heroic Generation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ---------------------- */
+/* GLOBAL STYLES          */
+/* ---------------------- */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    background:#f7f7f7;
+    color:#222;
+}
+
+/* ---------------------- */
+/* NAVBAR                 */
+/* ---------------------- */
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#fff;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+nav a{
+    text-decoration:none;
+    color:#2575fc;
+    margin:0 12px;
+    font-weight:600;
+    transition:.3s;
+}
+nav a:hover{
+    color:#6a11cb;
+}
+
+/* ---------------------- */
+/* HERO SECTION           */
+/* ---------------------- */
+.hero{
+    padding:85px 20px;
+    text-align:center;
+    background:linear-gradient(135deg,#2575fc,#6a11cb);
+    color:#fff;
+    animation:fadeInUp 1.2s ease;
+}
+.hero h1{
+    font-size:46px;
+    font-weight:700;
+}
+.hero p{
+    font-size:18px;
+    opacity:.9;
+    margin-top:10px;
+}
+
+/* ---------------------- */
+/* SERVICES GRID          */
+/* ---------------------- */
+.services-section{
+    max-width:1150px;
+    margin:50px auto;
+    padding:0 20px;
+}
+.services-title{
+    text-align:center;
+    color:#2575fc;
+    font-size:32px;
+    font-weight:700;
+    margin-bottom:15px;
+    animation:slideIn 1s ease;
+}
+.services-subtext{
+    text-align:center;
+    max-width:700px;
+    margin:0 auto 40px;
+    line-height:1.6;
+    color:#555;
+    animation:fadeIn 1.2s ease;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.service-card{
+    background:#fff;
+    padding:25px;
+    border-radius:14px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:.35s ease;
+    animation:zoomIn .9s ease;
+    cursor:pointer;
+}
+.service-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 8px 18px rgba(0,0,0,0.18);
+}
+.service-icon{
+    font-size:42px;
+    margin-bottom:15px;
+    color:#2575fc;
+}
+.service-card h3{
+    font-size:22px;
+    color:#6a11cb;
+    margin-bottom:10px;
+}
+.service-card p{
+    line-height:1.6;
+    font-size:15px;
+    color:#444;
+}
+
+/* ---------------------- */
+/* FOOTER                 */
+/* ---------------------- */
+footer{
+    background:linear-gradient(135deg,#2575fc,#6a11cb);
+    color:#fff;
+    padding:25px;
+    margin-top:60px;
+    text-align:center;
+    animation:fadeIn 1.5s ease;
+}
+
+/* ---------------------- */
+/* ANIMATIONS             */
+/* ---------------------- */
+@keyframes fadeInUp{
+    0%{opacity:0;transform:translateY(40px);}
+    100%{opacity:1;transform:translateY(0);}
+}
+@keyframes fadeIn{
+    0%{opacity:0;}
+    100%{opacity:1;}
+}
+@keyframes zoomIn{
+    0%{transform:scale(.85);opacity:0;}
+    100%{transform:scale(1);opacity:1;}
+}
+@keyframes slideIn{
+    0%{opacity:0;transform:translateX(-40px);}
+    100%{opacity:1;transform:translateX(0);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="team.html">Team</a>
+    <a href="testimonies.html">Testimonies</a>
+    <a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Our Services</h1>
+    <p>Empowering young people through digital skills, leadership, mentorship, and faith-driven guidance.</p>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services-section">
+
+    <h2 class="services-title">What We Offer</h2>
+    <p class="services-subtext">
+        At Faith Heroic Generation, we provide services designed to transform youths spiritually,
+        mentally, and economically. Every program is practical, interactive, and results-oriented.
+    </p>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+            <div class="service-icon">💻</div>
+            <h3>Digital Skills Training</h3>
+            <p>We train youths in graphic design, video editing, web design, digital marketing, and more to prepare them for digital opportunities.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🎤</div>
+            <h3>Leadership Development</h3>
+            <p>Our leadership workshops build confidence, communication, responsibility, and influence in young minds.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🤝</div>
+            <h3>Mentorship Programs</h3>
+            <p>We connect young individuals with mentors who guide them in purpose discovery, personal growth, and career direction.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📘</div>
+            <h3>Faith & Character Building</h3>
+            <p>Our teachings help youths strengthen their spiritual life, moral values, and relationship with God.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🚀</div>
+            <h3>Entrepreneurship Coaching</h3>
+            <p>We support young entrepreneurs through training, business ideas, and income-building strategies.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🌍</div>
+            <h3>Community Outreach</h3>
+            <p>We create impactful projects that empower communities and encourage youths to serve with compassion.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2025 Faith Heroic Generation — All Rights Reserved
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Testimonies | Faith Heroic Generation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* -------------------------------- */
+/* GLOBAL                           */
+/* -------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f5f6fa;
+    color: #222;
+}
+
+/* -------------------------------- */
+/* NAVIGATION BAR                   */
+/* -------------------------------- */
+header {
+    background: #fff;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: 600;
+    color: #2575fc;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #6a11cb;
+}
+
+/* -------------------------------- */
+/* HERO SECTION                     */
+/* -------------------------------- */
+.hero {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    padding: 80px 20px;
+    text-align: center;
+    color: #fff;
+    animation: fadeInUp 1.2s ease-out;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* -------------------------------- */
+/* TESTIMONIALS SECTION             */
+/* -------------------------------- */
+.test-section {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+.test-title {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 700;
+    color: #2575fc;
+    margin-bottom: 12px;
+    animation: slideIn 1s ease;
+}
+
+.test-sub {
+    text-align: center;
+    font-size: 17px;
+    color: #444;
+    max-width: 720px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+    animation: fadeIn 1.3s ease;
+}
+
+/* Testimonies Grid */
+.test-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.test-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    animation: zoomIn 1s ease;
+    transition: .35s ease;
+}
+
+.test-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 17px rgba(0,0,0,0.15);
+}
+
+/* Portrait Image */
+.test-img {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 15px;
+    animation: float 5s ease-in-out infinite;
+}
+
+.test-name {
+    font-size: 20px;
+    text-align: center;
+    color: #6a11cb;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.test-text {
+    text-align: center;
+    margin-top: 5px;
+    color: #444;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* Additional Highlight Block */
+.success-block {
+    margin: 60px auto;
+    padding: 40px;
+    background: linear-gradient(135deg, #2575fc, #6a11cb);
+    color: #fff;
+    border-radius: 18px;
+    text-align: center;
+    animation: fadeInUp 1.5s ease;
+}
+
+.success-block h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.success-block p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 17px;
+    opacity: 0.95;
+}
+
+/* -------------------------------- */
+/* FOOTER                           */
+/* -------------------------------- */
+footer {
+    background: linear-gradient(135deg, #2575fc, #6a11cb);
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+    margin-top: 50px;
+    animation: fadeIn 1.3s ease;
+}
+
+/* -------------------------------- */
+/* ANIMATIONS                       */
+/* -------------------------------- */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-40px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.85); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="team.html">Team</a>
+    <a href="testimonies.html">Testimonies</a>
+    <a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Real Stories. Real Impact.</h1>
+    <p>See how Faith Heroic Generation is transforming lives through mentorship, digital skills, and faith-driven leadership.</p>
+</section>
+
+<!-- TESTIMONIES SECTION -->
+<section class="test-section">
+    
+    <h2 class="test-title">What People Are Saying</h2>
+    <p class="test-sub">These are real experiences from participants who journeyed with FHG and experienced transformation, growth, empowerment, and divine direction.</p>
+
+    <div class="test-grid">
+
+        <div class="test-card">
+            <img src="https://via.placeholder.com/85" class="test-img">
+            <h3 class="test-name">Remi</h3>
+            <p class="test-text">
+                “FHG helped me earn my first freelance income! I gained confidence, clarity, 
+                and a community that pushed me to grow.”
+            </p>
+        </div>
+
+        <div class="test-card">
+            <img src="https://via.placeholder.com/85" class="test-img">
+            <h3 class="test-name">Sade</h3>
+            <p class="test-text">
+                “Thanks to the mentorship, I launched my small e-commerce business. 
+                Their training is practical and spiritually uplifting.”
+            </p>
+        </div>
+
+        <div class="test-card">
+            <img src="https://via.placeholder.com/85" class="test-img">
+            <h3 class="test-name">Tunde</h3>
+            <p class="test-text">
+                “I now lead a youth group in my community. FHG taught me servant leadership, 
+                communication, and mindset mastery.”
+            </p>
+        </div>
+
+        <div class="test-card">
+            <img src="https://via.placeholder.com/85" class="test-img">
+            <h3 class="test-name">Joy</h3>
+            <p class="test-text">
+                “The digital marketing class changed everything. I now manage social media 
+                pages and earn consistently each month.”
+            </p>
+        </div>
+
+        <div class="test-card">
+            <img src="https://via.placeholder.com/85" class="test-img">
+            <h3 class="test-name">Kenny</h3>
+            <p class="test-text">
+                “From zero skills to getting my first international client! FHG is a blessing 
+                to this generation.”
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SUCCESS BLOCK -->
+<div class="success-block">
+    <h2>Over 500+ Youths Empowered</h2>
+    <p>
+        Faith Heroic Generation continues to mentor, empower, train, and guide young people 
+        into digital relevance, financial stability, and purposeful living.
+    </p>
+</div>
+
+<footer>
+    © 2025 Faith Heroic Generation — All Rights Reserved.
+</footer>
+
+</body>
+</html>

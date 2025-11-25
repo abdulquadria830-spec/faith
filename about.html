@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Us | Faith Heroic Generation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ---------------------- */
+/* GLOBAL STYLE SETTINGS  */
+/* ---------------------- */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    background:#f7f7f7;
+    color:#222;
+    scroll-behavior:smooth;
+}
+
+/* ---------------------- */
+/* NAVBAR                 */
+/* ---------------------- */
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#fff;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+nav a{
+    text-decoration:none;
+    color:#2575fc;
+    margin:0 12px;
+    font-weight:600;
+    transition:.3s ease;
+}
+nav a:hover{
+    color:#6a11cb;
+}
+
+/* ---------------------- */
+/* HERO SECTION           */
+/* ---------------------- */
+.hero{
+    padding:90px 20px;
+    text-align:center;
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    color:#fff;
+    animation:fadeInUp 1.2s ease;
+}
+.hero h1{
+    font-size:46px;
+    font-weight:700;
+}
+.hero p{
+    max-width:650px;
+    margin:15px auto 0;
+    font-size:18px;
+    opacity:.9;
+}
+
+/* ---------------------- */
+/* CONTENT SECTION        */
+/* ---------------------- */
+.section{
+    padding:50px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+.section h2{
+    color:#2575fc;
+    margin-bottom:12px;
+    font-size:30px;
+    font-weight:700;
+    animation:slideIn 1s ease;
+}
+.section p{
+    margin-bottom:15px;
+    line-height:1.7;
+    font-size:16px;
+    animation:fadeIn 1.2s ease;
+}
+
+/* ---------------------- */
+/*  VALUES / CARDS        */
+/* ---------------------- */
+.values{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:14px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:.3s ease;
+    animation:zoomIn .8s ease;
+}
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 6px 15px rgba(0,0,0,0.18);
+}
+.card h3{
+    color:#6a11cb;
+    font-size:22px;
+    margin-bottom:12px;
+}
+
+/* ---------------------- */
+/*  "WHY CHOOSE FHG"      */
+/* ---------------------- */
+.choose{
+    margin-top:50px;
+}
+.icon-box{
+    display:flex;
+    align-items:flex-start;
+    gap:15px;
+    margin-bottom:20px;
+    background:#fff;
+    padding:18px;
+    border-radius:12px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.08);
+    transition:.3s;
+}
+.icon-box:hover{
+    transform:scale(1.03);
+}
+.icon{
+    font-size:28px;
+    color:#2575fc;
+}
+
+/* ---------------------- */
+/* FOOTER                 */
+/* ---------------------- */
+footer{
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    color:#fff;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+    animation:fadeIn 1.5s ease;
+}
+
+/* ---------------------- */
+/* ANIMATIONS             */
+/* ---------------------- */
+@keyframes fadeInUp{
+    0%{opacity:0;transform:translateY(40px);}
+    100%{opacity:1;transform:translateY(0);}
+}
+@keyframes fadeIn{
+    0%{opacity:0;}
+    100%{opacity:1;}
+}
+@keyframes zoomIn{
+    0%{transform:scale(.85);opacity:0;}
+    100%{transform:scale(1);opacity:1;}
+}
+@keyframes slideIn{
+    0%{transform:translateX(-40px);opacity:0;}
+    100%{transform:translateX(0);opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="team.html">Team</a>
+    <a href="testimonies.html">Testimonies</a>
+    <a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>About Faith Heroic Generation</h1>
+    <p>Raising a generation rooted in purpose, creativity, leadership, and faith.</p>
+</section>
+
+<!-- MAIN CONTENT -->
+<section class="section">
+    <h2>Who We Are</h2>
+    <p>
+        Faith Heroic Generation (FHG) is a youth-focused organization passionate about helping young
+        people discover purpose, master digital skills, and lead with strong moral values. We believe
+        that transformation starts from within—so our programs blend spirituality, leadership, and
+        practical digital training.
+    </p>
+
+    <h2>Our Mission</h2>
+    <p>
+        To empower young people with the skills, mentorship, confidence, and values needed to thrive
+        in the digital economy and make meaningful impact in their communities.
+    </p>
+
+    <h2>Our Vision</h2>
+    <p>
+        A generation of world-class, faith-driven leaders who create sustainable income, solve
+        problems, innovate ethically, and lift others through their influence.
+    </p>
+
+    <h2>Our Core Values</h2>
+
+    <div class="values">
+        <div class="card">
+            <h3>Purpose</h3>
+            <p>Helping young people discover their identity, gifts, and mission in life.</p>
+        </div>
+
+        <div class="card">
+            <h3>Excellence</h3>
+            <p>We train youths to approach work, leadership, and service with high standards.</p>
+        </div>
+
+        <div class="card">
+            <h3>Leadership</h3>
+            <p>
+              FHG builds confident, responsible leaders committed to influencing their world positively.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Faith</h3>
+            <p>Spiritual grounding is key to growth — we connect skill, character, and divine purpose.</p>
+        </div>
+    </div>
+
+    <h2 class="choose">Why Choose FHG?</h2>
+
+    <div class="icon-box">
+        <div class="icon">💡</div>
+        <p>We combine digital training, mentorship, and faith—creating a balanced pathway for growth.</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon">📘</div>
+        <p>Our programs are practical, youth-friendly, and results-oriented.</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon">🤝</div>
+        <p>You become part of a supportive community that grows together.</p>
+    </div>
+
+    <div class="icon-box">
+        <div class="icon">🚀</div>
+        <p>We help youths launch income streams and build sustainable futures.</p>
+    </div>
+
+</section>
+
+<footer>
+    © 2025 Faith Heroic Generation — All Rights Reserved
+</footer>
+
+</body>
+</html>

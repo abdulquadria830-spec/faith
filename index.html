@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Faith Heroic Generation | Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* GLOBAL STYLES */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#f7f7f7;color:#222;scroll-behavior:smooth;}
+header{position:sticky;top:0;z-index:1000;background:#fff;box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+nav{display:flex;justify-content:space-between;align-items:center;padding:15px 30px;}
+nav a{margin:0 12px;text-decoration:none;color:#2575fc;font-weight:600;transition:.3s;}
+nav a:hover{color:#6a11cb;}
+
+/* HERO */
+.hero{
+background:linear-gradient(135deg,#6a11cb,#2575fc);
+padding:90px 20px;text-align:center;color:#fff;
+animation:fadeInUp 1.2s ease;
+}
+.hero h1{font-size:42px;margin-bottom:10px;}
+.hero p{max-width:700px;margin:auto;font-size:18px;opacity:.9;}
+.logo{width:90px;margin-bottom:15px;animation:float 6s ease-in-out infinite;}
+
+/* BUTTONS */
+.btn{
+display:inline-block;margin-top:20px;
+padding:12px 24px;background:#fff;color:#2575fc;
+border-radius:8px;font-weight:600;text-decoration:none;
+transition:.3s;animation:slideUp 1.3s ease;
+}
+.btn:hover{transform:scale(1.07);background:#f0f0f0;}
+
+/* GALLERY */
+.gallery{padding:60px 20px;text-align:center;}
+.gallery h2{font-size:32px;color:#2575fc;margin-bottom:30px;}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;padding:20px;
+}
+.grid img{
+width:100%;border-radius:12px;
+animation:zoomIn .9s ease;transition:.4s;
+}
+.grid img:hover{transform:scale(1.1);}
+
+/* FOOTER */
+footer{
+background:linear-gradient(135deg,#6a11cb,#2575fc);
+color:#fff;text-align:center;padding:25px;
+animation:fadeIn 1.5s ease;
+}
+
+/* ANIMATIONS */
+@keyframes fadeInUp{
+0%{opacity:0;transform:translateY(40px);}
+100%{opacity:1;transform:translateY(0);}
+}
+@keyframes zoomIn{
+0%{transform:scale(.8);opacity:0;}
+100%{transform:scale(1);opacity:1;}
+}
+@keyframes slideUp{
+0%{transform:translateY(20px);opacity:0;}
+100%{transform:translateY(0);opacity:1;}
+}
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-12px);}
+}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+  <div class="left"><a href="index.html"><img src="logo.jpg" class="logo"></a></div>
+  <div class="right">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="team.html">Team</a>
+    <a href="testimonies.html">Testimonies</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+</header>
+
+<section class="hero">
+  <img src="logo.jpg" class="logo">
+  <h1>Faith Heroic Generation (FHG)</h1>
+  <p>Empowering young minds with digital skills, leadership development, and faith-driven mentorship.</p>
+  <a href="about.html" class="btn">Learn More</a>
+</section>
+
+<section class="gallery">
+  <h2>Our Community in Action</h2>
+  <div class="grid">
+    <img src="nigt.jpg">
+    <img src="jag.jpg">
+    <img src="ttr.jpg">
+    <img src="jja.jpg">
+  </div>
+</section>
+
+<footer>
+  © 2025 Faith Heroic Generation — All Rights Reserved
+</footer>
+
+</body>
+</html>
